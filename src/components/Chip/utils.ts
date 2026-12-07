@@ -36,9 +36,7 @@ const getContainerColor = ({
   if (disabled) {
     // A disabled selected chip keeps its filled look (no outline); only a
     // disabled unselected outlined chip stays unfilled.
-    return isOutlined && !selected
-      ? 'transparent'
-      : theme.colors.stateLayerPressed;
+    return isOutlined && !selected ? 'transparent' : theme.colors.onSurface;
   }
 
   if (customBackgroundColor !== undefined) {
@@ -154,8 +152,8 @@ export const getChipColors = ({
       ...baseChipColorProps,
       customBackgroundColor,
     }),
-    rippleColor: theme.colors.stateLayerPressed,
-    focusedColor: theme.colors.stateLayerPressed,
-    avatarOverlayColor: theme.colors.stateLayerPressed,
+    rippleColor: theme.colors.onSurface,
+    focusedColor: theme.colors.onSurface,
+    avatarOverlayColor: theme.colors.onSurface,
   };
 };

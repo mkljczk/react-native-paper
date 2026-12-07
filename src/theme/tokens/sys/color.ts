@@ -1,6 +1,3 @@
-import color from 'color';
-
-import { state } from './state';
 import type { ContrastLevel, ElevationColors, ThemeColors } from '../../types';
 import { palette as defaultPalette } from '../ref/palette';
 
@@ -351,22 +348,12 @@ export function getRoleColor(
   opts: {
     mode: 'light' | 'dark';
     role: keyof MappedRoles;
-    contrast?: Contrast;
+    contrast?: ContrastLevel;
   }
 ): string {
   const contrast = opts.contrast ?? 'standard';
-  const tones = roleToTone[opts.mode][contrast];
-  if (opts.role === 'stateLayerPressed') {
-    return withPressedOpacity(palette[tones.onSurface]);
-  }
-  return palette[tones[opts.role]];
+  return palette[roleToTone[opts.mode][contrast][opts.role]];
 }
-
-/** Works out the press state layer up front, because changing alpha at
- *  runtime breaks PlatformColor on Android.
- *  @see ThemeColors.stateLayerPressed */
-const withPressedOpacity = (onSurface: string) =>
-  color(onSurface).alpha(state.opacity.pressed).rgb().string();
 
 /** Builds the color scheme for a mode and contrast level. */
 export function buildScheme(
@@ -384,8 +371,6 @@ export function buildScheme(
 
   return {
     ...mapped,
-    ...mapped,
-    stateLayerPressed: withPressedOpacity(palette[tones.onSurface]),
     elevation: {
       level0: 'transparent',
       level1: palette[elevTones.level1],

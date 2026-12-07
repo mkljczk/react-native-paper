@@ -128,17 +128,6 @@ describe('contrast levels', () => {
     );
   });
 
-  it('derives the pressed state layer from the scheme onSurface', () => {
-    const { colors } = HighContrastLightTheme;
-
-    expect(colors.stateLayerPressed).toBe(
-      asColor(colors.onSurface).alpha(0.1).rgb().string()
-    );
-    expect(colors.stateLayerPressed).not.toBe(
-      LightTheme.colors.stateLayerPressed
-    );
-  });
-
   it('keeps the fixed surfaces the same at every contrast level', () => {
     // The fixed surfaces stay put so they can be shared across light and dark.
     // Their `on*FixedVariant` foregrounds still darken to hold the ratio.

@@ -580,7 +580,7 @@ A library that reads `theme.animation.scale` to turn its own animations off shou
 - **`selectedColor`** now also tints the trailing icon and the border of an unselected outlined chip, at full strength (the border used to be at 29% opacity). A disabled chip ignores it.
 - An unselected `flat` chip uses `surfaceContainerLow` instead of `secondaryContainer`, with an `onSurfaceVariant` label and a `primary` leading icon.
 - A selected chip uses the `secondaryContainer` color in both modes (outlined chips used to stay on `surface`), and `elevated` chips use `surfaceContainerLow`.
-- Disabled chips use the `stateLayerPressed` container color.
+- Disabled chips use a translucent `onSurface` container color.
 - A focused chip body uses the focus state layer color on every platform.
 
 #### Close button and touch targets

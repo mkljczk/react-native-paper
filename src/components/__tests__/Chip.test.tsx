@@ -573,7 +573,7 @@ describe('getChipColor - background color', () => {
         isOutlined: false,
       })
     ).toMatchObject({
-      backgroundColor: theme.colors.stateLayerPressed,
+      backgroundColor: theme.colors.onSurface,
     });
   });
 
@@ -588,7 +588,7 @@ describe('getChipColor - background color', () => {
         isOutlined: true,
       })
     ).toMatchObject({
-      backgroundColor: theme.colors.stateLayerPressed,
+      backgroundColor: theme.colors.onSurface,
     });
   });
 
@@ -609,12 +609,12 @@ describe('getChipColor - background color', () => {
 });
 
 describe('getChipColor - ripple color', () => {
-  it('uses the precomputed state layer color', () => {
+  it('uses the onSurface color for the state layer', () => {
     const theme = {
       ...LightTheme,
       colors: {
         ...LightTheme.colors,
-        stateLayerPressed: 'rgba(29, 27, 32, 0.1)',
+        onSurface: 'rgba(29, 27, 32, 1)',
       },
     };
 
@@ -624,8 +624,8 @@ describe('getChipColor - ripple color', () => {
         isOutlined: true,
       })
     ).toMatchObject({
-      rippleColor: 'rgba(29, 27, 32, 0.1)',
-      avatarOverlayColor: 'rgba(29, 27, 32, 0.1)',
+      rippleColor: 'rgba(29, 27, 32, 1)',
+      avatarOverlayColor: 'rgba(29, 27, 32, 1)',
     });
   });
 });

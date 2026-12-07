@@ -2760,7 +2760,7 @@ exports[`renders selected chip with avatar and a check overlay 1`] = `
                 "top": 0,
               },
               {
-                "backgroundColor": "rgba(29, 27, 32, 0.1)",
+                "backgroundColor": "rgba(29, 27, 32, 1)",
               },
             ]
           }

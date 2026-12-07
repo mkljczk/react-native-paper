@@ -219,6 +219,12 @@ exports[`does not affect the leading segment when the trailing segment is select
             {
               "height": "100%",
             },
+            {
+              "borderBottomEndRadius": 4,
+              "borderBottomStartRadius": 20,
+              "borderTopEndRadius": 4,
+              "borderTopStartRadius": 20,
+            },
             null,
           ],
         ]
@@ -871,6 +877,12 @@ exports[`hides the state layer when disabled, even if selected 1`] = `
             {
               "height": "100%",
             },
+            {
+              "borderBottomEndRadius": 4,
+              "borderBottomStartRadius": 20,
+              "borderTopEndRadius": 4,
+              "borderTopStartRadius": 20,
+            },
             null,
           ],
         ]
@@ -1516,6 +1528,12 @@ exports[`matches the disabled snapshot in elevated mode 1`] = `
           [
             {
               "height": "100%",
+            },
+            {
+              "borderBottomEndRadius": 4,
+              "borderBottomStartRadius": 20,
+              "borderTopEndRadius": 4,
+              "borderTopStartRadius": 20,
             },
             null,
           ],
@@ -2163,6 +2181,12 @@ exports[`matches the disabled snapshot in filled mode 1`] = `
             {
               "height": "100%",
             },
+            {
+              "borderBottomEndRadius": 4,
+              "borderBottomStartRadius": 20,
+              "borderTopEndRadius": 4,
+              "borderTopStartRadius": 20,
+            },
             null,
           ],
         ]
@@ -2808,6 +2832,12 @@ exports[`matches the disabled snapshot in outlined mode 1`] = `
           [
             {
               "height": "100%",
+            },
+            {
+              "borderBottomEndRadius": 4,
+              "borderBottomStartRadius": 20,
+              "borderTopEndRadius": 4,
+              "borderTopStartRadius": 20,
             },
             null,
           ],
@@ -3455,6 +3485,12 @@ exports[`matches the disabled snapshot in tonal mode 1`] = `
             {
               "height": "100%",
             },
+            {
+              "borderBottomEndRadius": 4,
+              "borderBottomStartRadius": 20,
+              "borderTopEndRadius": 4,
+              "borderTopStartRadius": 20,
+            },
             null,
           ],
         ]
@@ -4100,6 +4136,12 @@ exports[`matches the snapshot for the extra-large size 1`] = `
           [
             {
               "height": "100%",
+            },
+            {
+              "borderBottomEndRadius": 12,
+              "borderBottomStartRadius": 68,
+              "borderTopEndRadius": 12,
+              "borderTopStartRadius": 68,
             },
             null,
           ],
@@ -4753,6 +4795,12 @@ exports[`matches the snapshot for the extra-small size 1`] = `
             {
               "height": "100%",
             },
+            {
+              "borderBottomEndRadius": 4,
+              "borderBottomStartRadius": 16,
+              "borderTopEndRadius": 4,
+              "borderTopStartRadius": 16,
+            },
             null,
           ],
         ]
@@ -5405,6 +5453,12 @@ exports[`matches the snapshot for the large size 1`] = `
             {
               "height": "100%",
             },
+            {
+              "borderBottomEndRadius": 8,
+              "borderBottomStartRadius": 48,
+              "borderTopEndRadius": 8,
+              "borderTopStartRadius": 48,
+            },
             null,
           ],
         ]
@@ -6050,6 +6104,12 @@ exports[`matches the snapshot for the medium size 1`] = `
           [
             {
               "height": "100%",
+            },
+            {
+              "borderBottomEndRadius": 4,
+              "borderBottomStartRadius": 28,
+              "borderTopEndRadius": 4,
+              "borderTopStartRadius": 28,
             },
             null,
           ],
@@ -6702,6 +6762,12 @@ exports[`matches the snapshot for the small size 1`] = `
           [
             {
               "height": "100%",
+            },
+            {
+              "borderBottomEndRadius": 4,
+              "borderBottomStartRadius": 20,
+              "borderTopEndRadius": 4,
+              "borderTopStartRadius": 20,
             },
             null,
           ],
@@ -7361,6 +7427,12 @@ exports[`matches the snapshot in elevated mode 1`] = `
             {
               "height": "100%",
             },
+            {
+              "borderBottomEndRadius": 4,
+              "borderBottomStartRadius": 20,
+              "borderTopEndRadius": 4,
+              "borderTopStartRadius": 20,
+            },
             null,
           ],
         ]
@@ -8018,6 +8090,12 @@ exports[`matches the snapshot in filled mode 1`] = `
           [
             {
               "height": "100%",
+            },
+            {
+              "borderBottomEndRadius": 4,
+              "borderBottomStartRadius": 20,
+              "borderTopEndRadius": 4,
+              "borderTopStartRadius": 20,
             },
             null,
           ],
@@ -8677,6 +8755,12 @@ exports[`matches the snapshot in outlined mode 1`] = `
             {
               "height": "100%",
             },
+            {
+              "borderBottomEndRadius": 4,
+              "borderBottomStartRadius": 20,
+              "borderTopEndRadius": 4,
+              "borderTopStartRadius": 20,
+            },
             null,
           ],
         ]
@@ -9335,6 +9419,12 @@ exports[`matches the snapshot in tonal mode 1`] = `
             {
               "height": "100%",
             },
+            {
+              "borderBottomEndRadius": 4,
+              "borderBottomStartRadius": 20,
+              "borderTopEndRadius": 4,
+              "borderTopStartRadius": 20,
+            },
             null,
           ],
         ]
@@ -9992,6 +10082,12 @@ exports[`matches the snapshot with a custom button color 1`] = `
           [
             {
               "height": "100%",
+            },
+            {
+              "borderBottomEndRadius": 4,
+              "borderBottomStartRadius": 20,
+              "borderTopEndRadius": 4,
+              "borderTopStartRadius": 20,
             },
             null,
           ],
@@ -10654,6 +10750,12 @@ exports[`passes buttonStyle and its own segment style to each container 1`] = `
           [
             {
               "height": "100%",
+            },
+            {
+              "borderBottomEndRadius": 4,
+              "borderBottomStartRadius": 20,
+              "borderTopEndRadius": 4,
+              "borderTopStartRadius": 20,
             },
             null,
           ],

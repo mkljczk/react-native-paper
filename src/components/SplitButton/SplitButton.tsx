@@ -44,7 +44,6 @@ import type { ThemeProp } from '../../theme/types';
 import hasTouchHandler from '../../utils/hasTouchHandler';
 import { isKeyboardFocusEvent } from '../../utils/isKeyboardFocusEvent';
 import ActivityIndicator from '../ActivityIndicator';
-// import { getButtonTouchableRippleStyle } from '../Button/utils';
 import Icon, { type IconSource } from '../Icon';
 import Surface, { type SurfaceStyle } from '../Surface';
 import TouchableRipple, {
@@ -645,7 +644,7 @@ const SplitButton = ({
           rippleColor={rippleColor}
           style={[
             styles.ripple,
-            // getButtonTouchableRippleStyle(leadingShape, colors.borderWidth),
+            leadingShape,
             Platform.OS === 'web' ? webNoOutline : null,
           ]}
           testID={testID}
