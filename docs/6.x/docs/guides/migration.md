@@ -346,14 +346,14 @@ The `roundness` theme property was removed. Corner radii are now set in `theme.s
 
 In 5.x, each of these components multiplied `roundness` by a fixed number, and the 6.x defaults match the 5.x corners with the default `roundness` of 4. To port a custom `roundness`, set each role to your `roundness` times its multiplier:
 
-| Role             | Default | 5.x multiplier | Components                                     |
-| ---------------- | ------- | -------------- | ---------------------------------------------- |
-| `extraSmall`     | 4       | 1              | `Menu`, `Snackbar`, `Tooltip`                  |
-| `small`          | 8       | 2              | `Chip`                                         |
-| `medium`         | 12      | 3              | `Card`                                         |
-| `large`          | 16      | 4              | `FAB` and `FAB.Extended` at the default `size` |
-| `largeIncreased` | 20      | 5              | `SegmentedButtons`                             |
-| `extraLarge`     | 28      | 7              | `Dialog`, `Searchbar` (`mode="bar"`)           |
+| Role             | Default | 5.x multiplier | Components                                          |
+| ---------------- | ------- | -------------- | --------------------------------------------------- |
+| `extraSmall`     | 4       | 1              | `Snackbar`, `Tooltip`                               |
+| `small`          | 8       | 2              | `Chip`                                              |
+| `medium`         | 12      | 3              | `Card`                                              |
+| `large`          | 16      | 4              | `FAB` and `FAB.Extended` at the default `size`      |
+| `largeIncreased` | 20      | 5              | `SegmentedButtons`                                  |
+| `extraLarge`     | 28      | 7              | `Dialog`, `Drawer.Item`, `Searchbar` (`mode="bar"`) |
 
 `Button` (5.x multiplier 5) is a full pill by default and doesn't read a corner role at rest. With `shape="square"` it reads the corner of its `size`, as listed in the Button section's [Style](#style) notes: `medium` at the default `small` size.
 
@@ -1291,7 +1291,13 @@ The `overlayAccessibilityLabel` prop was renamed to `dismissAccessibilityLabel`:
 </Menu>
 ```
 
+`Menu` and `Menu.Item` now follow the Material Design 3 menu specs. The surface is `surfaceContainerLow` instead of `theme.colors.elevation.level2`. The `elevation` prop is unchanged but now only sets the shadow; it no longer changes the fill color. Its corners are 16dp instead of 4dp. To change the fill, override `surfaceContainerLow` in your theme. Item titles use `labelLarge` instead of `bodyLarge`, and items have 4dp corners, or 12dp when `selected`.
+
+New: `Menu` takes `colorScheme` (`standard` or `vibrant`), and `Menu.Item` takes `selected`, `supportingText` and `trailingSupportingText`.
+
 On web, a menu now closes on the Escape key when it is pressed down, instead of when it is released. Back and Escape dismiss only the topmost overlay, so a menu opened from a `Modal` or `Dialog` closes first and leaves the modal open.
+
+On Android, opening a menu now moves screen reader focus to its first enabled item, and closing it moves focus back to the anchor. With a hardware keyboard, the Up and Down arrow keys move between the enabled items and skip disabled ones. Moving keyboard focus into the menu when it opens also needs React Native's `enableImperativeFocus` feature flag, which is off by default; without it, TalkBack still works, but the keyboard focus stays where it was.
 
 On Android, an open menu now also keeps the back press: it calls `onDismiss`, and the screen behind no longer goes back. Previously the press reached that screen as well. Without an `onDismiss`, the menu leaves the press to whatever is underneath, so pass one to close the menu on back.
 
