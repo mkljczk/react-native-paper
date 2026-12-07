@@ -261,13 +261,12 @@ function useTransition(theme: InternalTheme): AnimatedStyle<ViewStyle> {
   return React.useMemo(
     () => ({
       transitionProperty: ['opacity', 'backgroundColor'],
-      transitionDuration: theme.motion.duration.short3 * theme.animation.scale,
+      transitionDuration: theme.motion.duration.short3,
       transitionTimingFunction: cubicBezier(...theme.motion.easing.standard),
     }),
     [
       theme.motion.duration.short3,
       theme.motion.easing.standard,
-      theme.animation.scale,
     ]
   );
 }
