@@ -1,10 +1,10 @@
 /* eslint-disable prettier/prettier */
-import PaperProvider from "react-native-paper/lib/module/core/PaperProvider";
-import NavigationBar from "react-native-paper/lib/module/components/NavigationBar";
-import Button from "react-native-paper/lib/module/components/Button/Button";
-import FAB from "react-native-paper/lib/module/components/FAB";
-import Appbar from "react-native-paper/lib/module/components/Appbar";
-import { Palette } from "react-native-paper/lib/module/theme/tokens";
-import { NonExistent, NonExistentSecond as Stuff, LightTheme } from "react-native-paper/lib/module/index.js";
-import { ThemeProvider } from "react-native-paper/lib/module/core/theming";
-import { withTheme } from "react-native-paper/lib/module/core/theming";
+import PaperProvider from "@mkljczk/react-native-paper/lib/module/core/PaperProvider";
+import NavigationBar from "@mkljczk/react-native-paper/lib/module/components/NavigationBar";
+import Button from "@mkljczk/react-native-paper/lib/module/components/Button/Button";
+import FAB from "@mkljczk/react-native-paper/lib/module/components/FAB";
+import Appbar from "@mkljczk/react-native-paper/lib/module/components/Appbar";
+import { Palette } from "@mkljczk/react-native-paper/lib/module/theme/tokens";
+import { NonExistent, NonExistentSecond as Stuff, LightTheme } from "@mkljczk/react-native-paper/lib/module/index.js";
+import { ThemeProvider } from "@mkljczk/react-native-paper/lib/module/core/theming";
+import { withTheme } from "@mkljczk/react-native-paper/lib/module/core/theming";

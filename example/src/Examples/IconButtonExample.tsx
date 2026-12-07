@@ -8,13 +8,13 @@ import {
   Palette,
   Text,
   useTheme,
-} from 'react-native-paper';
+} from '@mkljczk/react-native-paper';
 import type {
   IconButtonMode,
   IconButtonShape,
   IconButtonSize,
   IconButtonWidth,
-} from 'react-native-paper';
+} from '@mkljczk/react-native-paper';
 
 import ScreenWrapper from '../ScreenWrapper';
 

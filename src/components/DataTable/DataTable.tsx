@@ -28,7 +28,7 @@ export type Props = ViewProps & {
  * ## Usage
  * ```tsx
  * import * as React from 'react';
- * import { DataTable } from 'react-native-paper';
+ * import { DataTable } from '@mkljczk/react-native-paper';
  *
  * const MyComponent = () => {
  *   const [page, setPage] = React.useState<number>(0);

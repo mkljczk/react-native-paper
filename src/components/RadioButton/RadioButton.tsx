@@ -92,7 +92,7 @@ const {
  * ```js
  * import * as React from 'react';
  * import { View } from 'react-native';
- * import { RadioButton } from 'react-native-paper';
+ * import { RadioButton } from '@mkljczk/react-native-paper';
  *
  * const MyComponent = () => {
  *   const [checked, setChecked] = React.useState('first');

@@ -1,8 +1,8 @@
 import * as React from 'react';
 import { ScrollView, StyleSheet, View } from 'react-native';
 
-import { Surface, Text, Palette, List, IconButton } from 'react-native-paper';
-import type { Elevation } from 'react-native-paper';
+import { Surface, Text, Palette, List, IconButton } from '@mkljczk/react-native-paper';
+import type { Elevation } from '@mkljczk/react-native-paper';
 
 import ScreenWrapper from '../ScreenWrapper';
 

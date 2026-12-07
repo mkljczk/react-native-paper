@@ -148,7 +148,7 @@ const DIALOG_ELEVATION: Elevation = 3;
  * ## Usage
  * ```js
  * import * as React from 'react';
- * import { Button, Dialog, PaperProvider } from 'react-native-paper';
+ * import { Button, Dialog, PaperProvider } from '@mkljczk/react-native-paper';
  *
  * const MyComponent = () => {
  *   const [visible, setVisible] = React.useState(false);

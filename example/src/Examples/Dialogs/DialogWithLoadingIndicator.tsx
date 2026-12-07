@@ -1,6 +1,6 @@
 import { ActivityIndicator, Platform, StyleSheet, View } from 'react-native';
 
-import { Dialog, Palette, Text, useTheme } from 'react-native-paper';
+import { Dialog, Palette, Text, useTheme } from '@mkljczk/react-native-paper';
 
 const DialogWithLoadingIndicator = ({
   visible,

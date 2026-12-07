@@ -8,7 +8,7 @@ import {
   TouchableRipple,
   useTheme,
   Button,
-} from 'react-native-paper';
+} from '@mkljczk/react-native-paper';
 
 type Props = {
   visible: boolean;

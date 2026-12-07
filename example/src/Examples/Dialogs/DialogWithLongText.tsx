@@ -1,6 +1,6 @@
 import { Dimensions, StyleSheet } from 'react-native';
 
-import { Dialog, Button } from 'react-native-paper';
+import { Dialog, Button } from '@mkljczk/react-native-paper';
 
 const DialogWithLongText = ({
   visible,

@@ -151,7 +151,7 @@ export type Props = Omit<ViewProps, 'style' | 'children'> & {
  * ```js
  * import * as React from 'react';
  * import { Image } from 'react-native';
- * import { Banner } from 'react-native-paper';
+ * import { Banner } from '@mkljczk/react-native-paper';
  *
  * const MyComponent = () => {
  *   const [visible, setVisible] = React.useState(true);
@@ -194,7 +194,7 @@ export type Props = Omit<ViewProps, 'style' | 'children'> & {
  *
  * ```js
  * import * as React from 'react';
- * import { Banner, TextInput } from 'react-native-paper';
+ * import { Banner, TextInput } from '@mkljczk/react-native-paper';
  *
  * const MyComponent = () => {
  *   const [visible, setVisible] = React.useState(true);

@@ -120,7 +120,7 @@ const RIPPLE_START_SCALE = 0.6;
  * ## Usage
  * ```js
  * import * as React from 'react';
- * import { Checkbox } from 'react-native-paper';
+ * import { Checkbox } from '@mkljczk/react-native-paper';
  *
  * const MyComponent = () => {
  *   const [checked, setChecked] = React.useState(false);

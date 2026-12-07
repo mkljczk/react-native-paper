@@ -10,8 +10,8 @@ import {
   Switch,
   Text,
   useTheme,
-} from 'react-native-paper';
-import type { FABSize, FABVariant } from 'react-native-paper';
+} from '@mkljczk/react-native-paper';
+import type { FABSize, FABVariant } from '@mkljczk/react-native-paper';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
 type FabType = 'icon' | 'extended' | 'extendedTransforming' | 'menu';

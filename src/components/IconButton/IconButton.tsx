@@ -134,7 +134,7 @@ export type Props = Omit<
  * ## Usage
  * ```js
  * import * as React from 'react';
- * import { IconButton, Palette } from 'react-native-paper';
+ * import { IconButton, Palette } from '@mkljczk/react-native-paper';
  *
  * const MyComponent = () => (
  *   <IconButton

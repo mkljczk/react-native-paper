@@ -158,7 +158,7 @@ export type Props = Omit<
  * ## Usage
  * ```js
  * import * as React from 'react';
- * import { List } from 'react-native-paper';
+ * import { List } from '@mkljczk/react-native-paper';
  *
  * const MyComponent = () => (
  *   <List.Item

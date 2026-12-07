@@ -36,7 +36,7 @@ const renderGallery = (images: string[]) =>
       alt=""
       className="paper-home-showcase__gallery-image"
       key={imageName}
-      src={`/react-native-paper/gallery/${imageName}`}
+      src={`/@mkljczk/react-native-paper/gallery/${imageName}`}
     />
   ));
 

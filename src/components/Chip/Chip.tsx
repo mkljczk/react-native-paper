@@ -214,7 +214,7 @@ const CLOSE_BUTTON_WEB_TOUCH_TARGET_INSET = CHIP_BODY_HIT_SLOP?.top ?? 0;
  * ## Usage
  * ```js
  * import * as React from 'react';
- * import { Chip } from 'react-native-paper';
+ * import { Chip } from '@mkljczk/react-native-paper';
  *
  * const MyComponent = () => (
  *   <Chip icon="information" onPress={() => console.log('Pressed')}>Example Chip</Chip>
