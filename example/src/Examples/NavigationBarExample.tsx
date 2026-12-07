@@ -6,7 +6,7 @@ import {
   SegmentedButtons,
   Switch,
   Text,
-} from 'react-native-paper';
+} from '@mkljczk/react-native-paper';
 
 type VariantMode = 'auto' | 'stacked' | 'horizontal';
 

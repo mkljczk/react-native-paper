@@ -11,7 +11,7 @@ import {
   SFSymbol,
   MaterialSymbol,
 } from '@react-navigation/native';
-import { Text, NavigationBar } from 'react-native-paper';
+import { Text, NavigationBar } from '@mkljczk/react-native-paper';
 
 function HomeScreen() {
   return (

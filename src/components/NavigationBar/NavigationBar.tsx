@@ -605,7 +605,7 @@ const NavigationBarItem = <Route extends BaseRoute>({
  * ```js
  * import * as React from 'react';
  * import { View } from 'react-native';
- * import { NavigationBar, Text, Provider } from 'react-native-paper';
+ * import { NavigationBar, Text, Provider } from '@mkljczk/react-native-paper';
  *
  * function HomeScreen() {
  *   return (

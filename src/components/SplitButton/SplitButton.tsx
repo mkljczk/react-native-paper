@@ -220,7 +220,7 @@ export type Props = Omit<ViewProps, 'children' | 'style'> & {
  * ## Usage
  * ```js
  * import * as React from 'react';
- * import { SplitButton } from 'react-native-paper';
+ * import { SplitButton } from '@mkljczk/react-native-paper';
  *
  * const MyComponent = () => (
  *   <SplitButton

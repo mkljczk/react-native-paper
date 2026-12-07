@@ -336,10 +336,7 @@ const Chip = ({
   const multiplier = compact ? 1.5 : 2;
 
   const labelSpacings = {
-    marginRight:
-      onClose ? 0 : rightIcon
-        ? 4 * multiplier
-        : 8 * multiplier,
+    marginRight: onClose ? 0 : rightIcon ? 4 * multiplier : 8 * multiplier,
     marginLeft:
       avatar || icon || (selected && showSelectedCheck)
         ? 4 * multiplier

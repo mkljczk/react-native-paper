@@ -1,7 +1,7 @@
 import * as React from 'react';
 import { StyleSheet, View } from 'react-native';
 
-import { List, Menu, SplitButton, Switch, useTheme } from 'react-native-paper';
+import { List, Menu, SplitButton, Switch, useTheme } from '@mkljczk/react-native-paper';
 
 import ScreenWrapper from '../ScreenWrapper';
 
