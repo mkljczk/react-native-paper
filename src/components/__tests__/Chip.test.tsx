@@ -9,6 +9,7 @@ import {
   jest,
 } from '@jest/globals';
 import { fireEvent, userEvent } from '@testing-library/react-native';
+import color from 'color';
 
 import PaperProvider from '../../core/PaperProvider';
 import { ownFocusEvent, render, screen, transitionOf } from '../../test-utils';
@@ -358,7 +359,7 @@ it('overlays the close button on top of the chip so its ripple spans behind it',
   expect(screen.getByTestId('chip-close').parent).toHaveStyle({
     bottom: 0,
     position: 'absolute',
-    right: 0,
+    end: 0,
     top: 0,
   });
 });

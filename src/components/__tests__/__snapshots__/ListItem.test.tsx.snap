@@ -384,7 +384,6 @@ exports[`renders list item with custom description 1`] = `
                       "alignItems": "center",
                       "flexDirection": "row",
                       "flexShrink": 1,
-                      "overflow": "hidden",
                       "position": "relative",
                     },
                     {
@@ -401,7 +400,7 @@ exports[`renders list item with custom description 1`] = `
                       "alignItems": "center",
                       "height": 18,
                       "justifyContent": "center",
-                      "marginRight": 8,
+                      "marginEnd": 8,
                       "width": 18,
                     }
                   }

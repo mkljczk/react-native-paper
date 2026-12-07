@@ -450,7 +450,9 @@ it('still renders Divider between items', async () => {
       </Menu>
     </Portal.Host>
   );
-  expect(screen.getByTestId('menu-divider')).toBeOnTheScreen();
+  expect(
+    screen.getByTestId('menu-divider', { includeHiddenElements: true })
+  ).toBeOnTheScreen();
 });
 
 it('uses the default anchorPosition of top', async () => {

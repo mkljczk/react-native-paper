@@ -354,7 +354,12 @@ export function getRoleColor(
     contrast?: Contrast;
   }
 ): string {
-  return palette[roleToTone[opts.mode][opts.contrast ?? 'standard'][opts.role]];
+  const contrast = opts.contrast ?? 'standard';
+  const tones = roleToTone[opts.mode][contrast];
+  if (opts.role === 'stateLayerPressed') {
+    return withPressedOpacity(palette[tones.onSurface]);
+  }
+  return palette[tones[opts.role]];
 }
 
 /** Works out the press state layer up front, because changing alpha at

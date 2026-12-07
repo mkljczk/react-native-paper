@@ -44,7 +44,7 @@ import type { ThemeProp } from '../../theme/types';
 import hasTouchHandler from '../../utils/hasTouchHandler';
 import { isKeyboardFocusEvent } from '../../utils/isKeyboardFocusEvent';
 import ActivityIndicator from '../ActivityIndicator';
-import { getButtonTouchableRippleStyle } from '../Button/utils';
+// import { getButtonTouchableRippleStyle } from '../Button/utils';
 import Icon, { type IconSource } from '../Icon';
 import Surface, { type SurfaceStyle } from '../Surface';
 import TouchableRipple, {
@@ -393,14 +393,10 @@ const SplitButton = ({
   // computed values that could drift apart.
   const disabledTimingConfig = React.useMemo(
     () => ({
-      duration: theme.motion.duration.short3 * theme.animation.scale,
+      duration: theme.motion.duration.short3,
       easing: Easing.bezier(...theme.motion.easing.standard),
     }),
-    [
-      theme.motion.duration.short3,
-      theme.motion.easing.standard,
-      theme.animation.scale,
-    ]
+    [theme.motion.duration.short3, theme.motion.easing.standard]
   );
   const disabledProgress = useSharedValue(disabled ? 1 : 0);
   React.useEffect(() => {
@@ -649,7 +645,7 @@ const SplitButton = ({
           rippleColor={rippleColor}
           style={[
             styles.ripple,
-            getButtonTouchableRippleStyle(leadingShape, colors.borderWidth),
+            // getButtonTouchableRippleStyle(leadingShape, colors.borderWidth),
             Platform.OS === 'web' ? webNoOutline : null,
           ]}
           testID={testID}
