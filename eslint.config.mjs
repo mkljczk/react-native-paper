@@ -260,7 +260,10 @@ export default defineConfig(
   {
     files: ['docs/**/*.{js,ts,tsx}'],
     settings: {
-      'import/core-modules': ['@rspress/core/runtime', '@mkljczk/react-native-paper'],
+      'import/core-modules': [
+        '@rspress/core/runtime',
+        '@mkljczk/react-native-paper',
+      ],
     },
   },
   {

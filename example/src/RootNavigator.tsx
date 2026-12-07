@@ -1,12 +1,12 @@
 import { Platform, StyleSheet, View } from 'react-native';
 
+import { Appbar } from '@mkljczk/react-native-paper';
 import { useNavigation } from '@react-navigation/native';
 import {
   createNativeStackNavigator,
   createNativeStackScreen,
   type NativeStackHeaderProps,
 } from '@react-navigation/native-stack';
-import { Appbar } from '@mkljczk/react-native-paper';
 
 import ExampleList, { examples } from './ExampleList';
 import { colorThemes } from '../utils';

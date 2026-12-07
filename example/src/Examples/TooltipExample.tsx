@@ -1,7 +1,6 @@
 import * as React from 'react';
 import { Linking, Platform, StyleSheet, View, Image } from 'react-native';
 
-import { useNavigation } from '@react-navigation/native';
 import {
   Appbar,
   Avatar,
@@ -14,6 +13,7 @@ import {
   Tooltip,
   Card,
 } from '@mkljczk/react-native-paper';
+import { useNavigation } from '@react-navigation/native';
 
 import ScreenWrapper from '../ScreenWrapper';
 

@@ -1,10 +1,13 @@
 import {
+  adaptNavigationTheme,
+  configureFonts,
+} from '@mkljczk/react-native-paper';
+import type { Theme } from '@mkljczk/react-native-paper';
+import {
   DarkTheme as NavigationDarkTheme,
   DefaultTheme as NavigationDefaultTheme,
 } from '@react-navigation/native';
 import type { Theme as ReactNavigationTheme } from '@react-navigation/native';
-import { adaptNavigationTheme, configureFonts } from '@mkljczk/react-native-paper';
-import type { Theme } from '@mkljczk/react-native-paper';
 
 /**
  * Merges the React Navigation theme into a Paper theme.

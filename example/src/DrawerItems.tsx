@@ -2,8 +2,6 @@ import * as React from 'react';
 import { Platform, StyleSheet, View } from 'react-native';
 import type { ColorValue } from 'react-native';
 
-import { DrawerContentScrollView } from '@react-navigation/drawer';
-import Constants, { ExecutionEnvironment } from 'expo-constants';
 import {
   Badge,
   Button,
@@ -16,6 +14,8 @@ import {
   TouchableRipple,
   useTheme,
 } from '@mkljczk/react-native-paper';
+import { DrawerContentScrollView } from '@react-navigation/drawer';
+import Constants, { ExecutionEnvironment } from 'expo-constants';
 
 import { dynamicThemeSupported } from '../utils';
 import { PreferencesContext } from './PreferencesContext';

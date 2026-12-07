@@ -1,7 +1,6 @@
 import * as React from 'react';
 import { Keyboard, StyleSheet } from 'react-native';
 
-import { useNavigation } from '@react-navigation/native';
 import {
   Avatar,
   List,
@@ -10,6 +9,7 @@ import {
   Snackbar,
   useTheme,
 } from '@mkljczk/react-native-paper';
+import { useNavigation } from '@react-navigation/native';
 
 import ScreenWrapper from '../ScreenWrapper';
 

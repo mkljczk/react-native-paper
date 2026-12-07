@@ -1,17 +1,6 @@
 import * as React from 'react';
 import { I18nManager, Platform } from 'react-native';
 
-import AsyncStorage from '@react-native-async-storage/async-storage';
-import {
-  createDrawerNavigator,
-  createDrawerScreen,
-} from '@react-navigation/drawer';
-import { createStaticNavigation } from '@react-navigation/native';
-import { useFonts } from 'expo-font';
-import { useKeepAwake } from 'expo-keep-awake';
-import * as SplashScreen from 'expo-splash-screen';
-import { StatusBar } from 'expo-status-bar';
-import * as Updates from 'expo-updates';
 import {
   DarkTheme,
   DynamicDarkTheme,
@@ -23,6 +12,17 @@ import {
   MediumContrastLightTheme,
   PaperProvider,
 } from '@mkljczk/react-native-paper';
+import AsyncStorage from '@react-native-async-storage/async-storage';
+import {
+  createDrawerNavigator,
+  createDrawerScreen,
+} from '@react-navigation/drawer';
+import { createStaticNavigation } from '@react-navigation/native';
+import { useFonts } from 'expo-font';
+import { useKeepAwake } from 'expo-keep-awake';
+import * as SplashScreen from 'expo-splash-screen';
+import { StatusBar } from 'expo-status-bar';
+import * as Updates from 'expo-updates';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
 import DrawerItems from './DrawerItems';

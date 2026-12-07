@@ -1,6 +1,7 @@
 import React from 'react';
 import { View, StyleSheet, Image } from 'react-native';
 
+import { Text, NavigationBar } from '@mkljczk/react-native-paper';
 import Icon from '@react-native-vector-icons/material-design-icons';
 import {
   createBottomTabNavigator,
@@ -11,7 +12,6 @@ import {
   SFSymbol,
   MaterialSymbol,
 } from '@react-navigation/native';
-import { Text, NavigationBar } from '@mkljczk/react-native-paper';
 
 function HomeScreen() {
   return (

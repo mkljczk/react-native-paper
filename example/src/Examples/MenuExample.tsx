@@ -2,7 +2,6 @@ import * as React from 'react';
 import { Platform, StyleSheet, View } from 'react-native';
 import type { GestureResponderEvent } from 'react-native';
 
-import { useNavigation } from '@react-navigation/native';
 import {
   Appbar,
   Button,
@@ -11,6 +10,7 @@ import {
   Menu,
   TouchableRipple,
 } from '@mkljczk/react-native-paper';
+import { useNavigation } from '@react-navigation/native';
 
 import ScreenWrapper from '../ScreenWrapper';
 

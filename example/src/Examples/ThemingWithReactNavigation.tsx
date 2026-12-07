@@ -1,5 +1,6 @@
 import { View, StyleSheet, Platform } from 'react-native';
 
+import { Text } from '@mkljczk/react-native-paper';
 import Icon from '@react-native-vector-icons/material-design-icons';
 import {
   createBottomTabNavigator,
@@ -8,7 +9,6 @@ import {
 } from '@react-navigation/bottom-tabs';
 import { PlatformPressable } from '@react-navigation/elements';
 import { createNativeStackNavigator } from '@react-navigation/native-stack';
-import { Text } from '@mkljczk/react-native-paper';
 
 function HomeScreen() {
   return (

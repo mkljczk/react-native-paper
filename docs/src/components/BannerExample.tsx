@@ -2,7 +2,6 @@ import * as React from 'react';
 import { StyleSheet, View } from 'react-native';
 import type { StyleProp, ViewStyle } from 'react-native';
 
-import { BrowserOnly } from '@rspress/core/runtime';
 import {
   Avatar,
   Button,
@@ -17,6 +16,7 @@ import {
   TextInput,
   useTheme,
 } from '@mkljczk/react-native-paper';
+import { BrowserOnly } from '@rspress/core/runtime';
 
 import { useColorMode } from './theme-common';
 

@@ -1,7 +1,14 @@
 import * as React from 'react';
 import { Image, StyleSheet, View } from 'react-native';
 
-import { Button, Chip, List, Switch, Text, useTheme } from '@mkljczk/react-native-paper';
+import {
+  Button,
+  Chip,
+  List,
+  Switch,
+  Text,
+  useTheme,
+} from '@mkljczk/react-native-paper';
 
 import ScreenWrapper from '../ScreenWrapper';
 
@@ -54,8 +61,6 @@ function OptionRow<T extends string>({
           <Chip
             key={option}
             mode="outlined"
-            compact
-            showSelectedOverlay
             selected={value === option}
             onPress={() => onChange(option)}
             style={styles.chip}

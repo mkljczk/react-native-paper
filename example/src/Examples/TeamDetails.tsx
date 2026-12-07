@@ -7,7 +7,6 @@ import {
   View,
 } from 'react-native';
 
-import { useNavigation, useRoute } from '@react-navigation/native';
 import {
   Appbar,
   NavigationBar,
@@ -20,6 +19,7 @@ import {
   FAB,
   PaperProvider,
 } from '@mkljczk/react-native-paper';
+import { useNavigation, useRoute } from '@react-navigation/native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
 import { colorThemes, teamResultsData } from '../../utils';
@@ -56,12 +56,7 @@ const News = () => {
           style={styles.chipsContainer}
           contentContainerStyle={styles.chipsContent}
         >
-          <Chip
-            selected
-            onPress={() => {}}
-            style={styles.chip}
-            showSelectedOverlay
-          >
+          <Chip selected onPress={() => {}} style={styles.chip}>
             Latest
           </Chip>
           <Chip onPress={() => {}} style={styles.chip}>
