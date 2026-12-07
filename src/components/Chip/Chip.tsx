@@ -48,6 +48,10 @@ export type Props = Omit<ViewProps, 'style'> & {
    */
   icon?: IconSource;
   /**
+   * Icon to display on the right of the `Chip`.
+   */
+  rightIcon?: IconSource;
+  /**
    * Avatar to display for the `Chip`. Both icon and avatar cannot be specified.
    */
   avatar?: React.ReactNode;
@@ -223,6 +227,7 @@ const Chip = ({
   mode = 'flat',
   children,
   icon,
+  rightIcon,
   avatar,
   selected = false,
   disabled = false,
@@ -331,7 +336,10 @@ const Chip = ({
   const multiplier = compact ? 1.5 : 2;
 
   const labelSpacings = {
-    marginRight: onClose ? 0 : 8 * multiplier,
+    marginRight:
+      onClose ? 0 : rightIcon
+        ? 4 * multiplier
+        : 8 * multiplier,
     marginLeft:
       avatar || icon || (selected && showSelectedCheck)
         ? 4 * multiplier
@@ -466,6 +474,16 @@ const Chip = ({
           >
             {children}
           </Text>
+          {rightIcon ? (
+            <View style={[styles.icon, styles.md3IconRight]}>
+              <Icon
+                source={rightIcon}
+                color={!disabled ? theme.colors.primary : iconColor}
+                size={18}
+                theme={theme}
+              />
+            </View>
+          ) : null}
         </View>
       </TouchableRipple>
       {onClose ? (
@@ -555,6 +573,10 @@ const styles = StyleSheet.create({
   md3Icon: {
     paddingLeft: 8,
     paddingRight: 0,
+  },
+  md3IconRight: {
+    paddingLeft: 0,
+    paddingRight: 8,
   },
   closeIcon: {
     marginRight: 4,
